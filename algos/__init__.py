@@ -25,5 +25,8 @@ def build_algorithm(
     elif algo_name in ("qmix", "vdn"):
         from algos.qmix.algorithm import QMIX
         return QMIX(env, cfg)
+    elif algo_name == "neurd":
+        from algos.neurd.algorithm import NeuRD
+        return NeuRD(env, cfg)
     else:
         raise ValueError(f"Unknown algorithm: {algo_name}")

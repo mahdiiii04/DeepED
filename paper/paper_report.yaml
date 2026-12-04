@@ -17,7 +17,7 @@ experiments:
   # ---- 1. theory validation: stateful Markov potential game, exact oracles ----
   - name: ring_main
     title: "Ring potential game: method comparison"
-    db: outputs/RingMain/results.db
+    db: outputs/RingMain2/results.db
     scenario: ring_game
     algos: [deep_ed, mappo, ippo, qmix]
     ref: deep_ed
@@ -70,7 +70,7 @@ experiments:
     title: "Potential GridWorld, shaped (agent_goal_reward = 0.1)"
     db: outputs/Two/results.db
     scenario: team_goal_shift
-    algos: [deep_ed, mappo, ippo, qmix]
+    algos: [deep_ed, mappo, ippo, qmix, deep_ed_safe]
     ref: deep_ed
     views:
       - {label: NashConv, key: nash/nash_conv, eps: 0.5}

@@ -31,7 +31,7 @@ import yaml
 DEFAULT_NAMES = {
     "deep_ed": "DeepED (clamp)", "deep_ed_safe": "DeepED (raw step)", "deep_ed_bnn": "BNN target",
     "deep_ed_replicator": "Replicator target", "deep_ed_softmax": "Exp.-weights target",
-    "mappo": "MAPPO", "ippo": "IPPO", "qmix": "QMIX",
+    "mappo": "MAPPO", "ippo": "IPPO", "qmix": "QMIX", "neurd": "NeuRD",
 }
 
 

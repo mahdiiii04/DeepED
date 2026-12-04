@@ -1,0 +1,38 @@
+seed: 0
+experiment_name: BattleOfSexes
+env_type: matrix_games
+algo_name: neurd
+sub_exp: ${env.scenario_name}/${algo_name}
+env:
+  scenario_name: battle_of_sexes
+  num_envs: null
+  max_steps: 100
+  device: null
+model:
+  shared_params: false
+  centralized_critic: true
+  depth: 2
+  num_cells: 64
+collector:
+  frames_per_batch: 51200
+  n_iters: 500
+  total_frames: null
+buffer:
+  memory_size: null
+train:
+  num_epochs: 10
+  minibatch_size: 4096
+  actor_lr: 0.0001
+  critic_lr: 0.001
+  max_grad_norm: 40.0
+  device: null
+  policy_every: 4
+loss:
+  gamma: 0.9
+  neurd_threshold: 2.0
+eval:
+  frequency: 10
+hydra:
+  run:
+    dir: .
+  output_subdir: null
